@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HS Flower Decoration & Events | Best Decorations</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-pink: #ff6b81;
+            --soft-gold: #d4af37;
+            --dark-text: #2d3436;
+            --light-bg: #fff9fa;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light-bg);
+            color: var(--dark-text);
+            line-height: 1.6;
+        }
+
+        /* Header & Hero */
+        header {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--primary-pink);
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero {
+            padding: 60px 20px;
+            text-align: center;
+            background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)), url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #666;
+        }
+
+        /* Services Grid */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: var(--primary-pink);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            border: 1px solid #eee;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .service-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .service-info h3 {
+            margin: 0;
+            font-size: 20px;
+            color: var(--dark-text);
+        }
+
+        .view-album-btn {
+            display: inline-block;
+            margin-top: 10px;
+            color: var(--primary-pink);
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        /* Action Buttons */
+        .fixed-actions {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 15px;
+            z-index: 2000;
+            width: 90%;
+            max-width: 400px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 15px;
+            border-radius: 50px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-call { background-color: #2ecc71; color: white; }
+        .btn-wa { background-color: #25d366; color: white; }
+
+        /* Instagram Section */
+        .social-section {
+            text-align: center;
+            padding: 60px 20px;
+            background: #fff;
+        }
+
+        .insta-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background: #f8f9fa;
+            padding: 40px 20px 100px 20px;
+            text-align: center;
+            border-top: 1px solid #eee;
+        }
+
+        .footer-details p {
+            margin: 5px 0;
+            font-size: 14px;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 24px; }
+            .services-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-text">HS FLOWER DECORATION AND EVENTS</div>
+    </header>
+
+    <section class="hero">
+        <h1>Beautiful Decorations for Your Special Day</h1>
+        <p>Simple • Elegant • Affordable</p>
+    </section>
+
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Services</h2>
+            <p>Click on any service to see our work photos</p>
+        </div>
+
+        <div class="services-grid">
+            <a href="https://photos.app.goo.gl/Weyn6QGjdnijmHxk8" target="_blank" class="service-card">
+                <img src="https://www.marriagecolours.com/wp-content/uploads/2025/04/Poorani-Gokulan-Wedding-Rkcc-Banner.jpg" alt="Stage" class="service-img">
+                <div class="service-info">
+                    <h3>Stage Decoration</h3>
+                    <span class="view-album-btn">View Album <i class="fas fa-external-link-alt"></i></span>
+                </div>
+            </a>
+
+            <a href="https://photos.app.goo.gl/NezPexK1ibgNkXFw6" target="_blank" class="service-card">
+                <img src="https://www.marriagecolours.com/wp-content/uploads/2024/08/Rajarajan-Vaishnavi-Confluence-Mahabalipuram-Reception-Decor-Chola-Theme.jpg" alt="Mantapa" class="service-img">
+                <div class="service-info">
+                    <h3>Mantapa Decoration</h3>
+                    <span class="view-album-btn">View Album <i class="fas fa-external-link-alt"></i></span>
+                </div>
+            </a>
+
+            <a href="https://photos.app.goo.gl/mzr3eB9ajSVpaP9Q7" target="_blank" class="service-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs5ccRPnjiK_Jdfujc3aU7TD-uPHPjfeOkyw&s" alt="Haldi" class="service-img">
+                <div class="service-info">
+                    <h3>Haldi / Baby Shower</h3>
+                    <span class="view-album-btn">View Album <i class="fas fa-external-link-alt"></i></span>
+                </div>
+            </a>
+
+            <a href="https://photos.app.goo.gl/LXDjt7o68ruMBKFz7" target="_blank" class="service-card">
+                <img src="https://www.rajumehandiart.com/assets/images/south-mehandi/south-mehandi-3.webp" alt="Mehandi" class="service-img">
+                <div class="service-info">
+                    <h3>Mehandi Decoration</h3>
+                    <span class="view-album-btn">View Album <i class="fas fa-external-link-alt"></i></span>
+                </div>
+            </a>
+
+            <a href="https://photos.app.goo.gl/EvAgcsgWhWCxJZmA9" target="_blank" class="service-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeqiw9ZTg4366mLjsLNVFFEZW3trCVN2PahA&s" alt="Entrance" class="service-img">
+                <div class="service-info">
+                    <h3>Entrance Decoration</h3>
+                    <span class="view-album-btn">View Album <i class="fas fa-external-link-alt"></i></span>
+                </div>
+            </a>
+
+            <a href="https://photos.app.goo.gl/819143XJCHwGwnMR9" target="_blank" class="service-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxLikWJSofO_edBXzYJDF0FYvRmz7S9BZQIA&s" alt="Garlands" class="service-img">
+                <div class="service-info">
+                    <h3>Flower Garlands</h3>
+                    <span class="view-album-btn">View Album <i class="fas fa-external-link-alt"></i></span>
+                </div>
+            </a>
+            
+            <a href="https://photos.app.goo.gl/H2TwMMiM2YYc2zQs7" target="_blank" class="service-card">
+                 <img src="https://i.pinimg.com/736x/83/e9/87/83e987bd7b3c9c17a519dabc03e24363.jpg" alt="Garlands" class="service-img">
+                <div class="service-info">
+                    <h3>Home Door Decoration</h3>
+                    <span class="view-album-btn">View Photos <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="https://photos.app.goo.gl/J7aGVLeBDscSVrBR6" target="_blank" class="service-card">
+                 <img src="https://homafy.com/wp-content/uploads/2024/01/welcome-board-for-pool-party-300x300.jpeg" alt="Garlands" class="service-img">
+                <div class="service-info">
+                    <h3>Name Boards</h3>
+                    <span class="view-album-btn">View Photos <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="https://photos.app.goo.gl/H18zpzXFqAvEMXWk9" target="_blank" class="service-card">
+                <img src="https://homafy.com/wp-content/uploads/2024/01/wedding-selfie-booth-1.jpeg" alt="Mantapa" class="service-img">
+                <div class="service-info">
+                    <h3>Photo Booth Decorations</h3>
+                    <span class="view-album-btn">View Album <i class="fas fa-external-link-alt"></i></span>
+                </div>
+            </a>
+            <a href="https://photos.app.goo.gl/TpbzngPq8pyFEmyi6" target="_blank" class="service-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa32D_tPL2Sf8EYCV6gblN8Ejxe8uULaZkuQ&s" alt="Mantapa" class="service-img">
+                <div class="service-info">
+                    <h3>Passage Decorations</h3>
+                    <span class="view-album-btn">View Album <i class="fas fa-external-link-alt"></i></span>
+                </div>
+            </a>
+            <a href="https://photos.app.goo.gl/aeERnUmHk7jGGqyJ8" target="_blank" class="service-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-2v0YUpwuAednMlOY0Q3GqEyWFEnNXvUw6Q&s" alt="Mantapa" class="service-img">
+                <div class="service-info">
+                    <h3>Devarakarya</h3>
+                    <span class="view-album-btn">View Album <i class="fas fa-external-link-alt"></i></span>
+                </div>
+            </a>
+            <a href="https://photos.app.goo.gl/mqJYJ8D2eACovgUb7" target="_blank" class="service-card">
+                <img src="https://i.pinimg.com/736x/e6/18/77/e61877285a8990b25a3d96b2db5c9d0b.jpg" alt="Mantapa" class="service-img">
+                <div class="service-info">
+                    <h3>Deepalarthi</h3>
+                    <span class="view-album-btn">View Album <i class="fas fa-external-link-alt"></i></span>
+                </div>
+            </a>
+            <a href="https://photos.app.goo.gl/JPjzy3DpNBs3B3pP9" target="_blank" class="service-card">
+                <img src="https://www.eventzfly.com/wp-content/uploads/2024/03/HWC_9-1.jpg" alt="Mantapa" class="service-img">
+                <div class="service-info">
+                    <h3>Chappar Decoration</h3>
+                    <span class="view-album-btn">View Photos <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <section class="social-section">
+        <h2>See Our Daily Work</h2>
+        <p>Follow us on Instagram for latest designs</p>
+        <a href="https://www.instagram.com/hs_decoration_events_143" target="_blank" class="insta-link">
+            <i class="fab fa-instagram"></i> Follow on Instagram
+        </a>
+    </section>
+
+    <footer>
+        <div class="footer-details">
+            <strong style="color: var(--primary-pink); font-size: 18px;">HS FLOWER DECORATION & EVENTS</strong>
+            <p>Near Anjaneya Temple, Hanumanahalli Road,</p>
+            <p>Echaghatta Village</p>
+            <p><i class="fas fa-phone"></i>91 78297 13440</p>
+            <p><i class="fab fa-instagram"></i> hs_decoration_events_143</p>
+        </div>
+    </footer>
+
+    <div class="fixed-actions">
+        <a href="tel:+7829713440" class="btn btn-call">
+            <i class="fas fa-phone-alt"></i> Call Now
+        </a>
+        <a href="https://wa.me/7829713440" target="_blank" class="btn btn-wa">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+    </div>
+
+</body>
+</html>
